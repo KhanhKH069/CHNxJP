@@ -1,0 +1,19 @@
+{
+  "language": "zh",
+  "base_model": "Qwen/Qwen3-ASR-1.7B-hf",
+  "local_model_dir": "models/Qwen3-ASR-1.7B-hf",
+  "fallback_light_model": "Qwen/Qwen3-ASR-0.6B-hf",
+  "hotword_alternative": "FunAudioLLM/Fun-ASR-Nano-2512",
+  "target_gpu": "NVIDIA RTX A4000 (16GB VRAM)",
+  "precision": "bf16",
+  "sample_rate": 16000,
+  "channels": 1,
+  "training": {
+    "method": "LoRA",
+    "gradient_checkpointing": true,
+    "recommended_clip_seconds": [5, 25]
+  },
+  "test_audio_dir": "test_audio",
+  "test_manifest": "test_audio/manifest.jsonl",
+  "train_audio_dir": "train_audio"
+}

@@ -1,0 +1,50 @@
+# Python / Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Model weights & checkpoints (download via scripts/download_models.py or store via LFS/Releases)
+models/
+CHN/models/
+JAP/models/
+CHN/checkpoints/
+JAP/checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Audio datasets (train & test)
+CHN/train_audio/
+CHN/test_audio/
+JAP/train_audio/
+JAP/train_audio_stage2_long/
+JAP/test_audio/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.webm
+*.mp4
+
+# Large benchmark raw prediction dumps & intermediate crawl caches
+CHN/benchmarks/preds_*.jsonl
+CHN/benchmarks/nbest_*.jsonl
+JAP/benchmarks/preds_*.jsonl
+JAP/benchmarks/nbest_*.jsonl
+scripts/super_long_progress_*.jsonl
+scripts/yt_candidates_*.json
+scripts/train_100h_state_*.json
+
+# Logs, temp & OS/IDE files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

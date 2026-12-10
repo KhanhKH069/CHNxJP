@@ -1,0 +1,45 @@
+{
+  "language": "JAP",
+  "tag": "before_base",
+  "model": "kotoba-tech/kotoba-whisper-v2.0",
+  "lora_path": null,
+  "timestamp": "2026-11-25T22:13:47",
+  "overall": {
+    "files": 320,
+    "audio_min": 924.51,
+    "morph_wer_pct": 15.39,
+    "cer_pct": 14.06,
+    "rtf": 0.0274,
+    "elapsed_sec": 1526.4
+  },
+  "by_category": {
+    "short": {
+      "files": 80,
+      "audio_min": 12.93,
+      "morph_wer_pct": 6.46,
+      "cer_pct": 5.71,
+      "rtf": 0.0476
+    },
+    "medium": {
+      "files": 80,
+      "audio_min": 32.79,
+      "morph_wer_pct": 7.46,
+      "cer_pct": 6.07,
+      "rtf": 0.0428
+    },
+    "long": {
+      "files": 80,
+      "audio_min": 125.74,
+      "morph_wer_pct": 9.52,
+      "cer_pct": 7.84,
+      "rtf": 0.0294
+    },
+    "super_long": {
+      "files": 80,
+      "audio_min": 753.05,
+      "morph_wer_pct": 16.87,
+      "cer_pct": 15.74,
+      "rtf": 0.026
+    }
+  }
+}

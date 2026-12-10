@@ -1,0 +1,54 @@
+{
+  "language": "CHN",
+  "tag": "after_t1_t2_ger",
+  "model": "Qwen/Qwen3-ASR-1.7B-hf + GER(Qwen3-4B-Instruct-2507)",
+  "timestamp": "2026-11-27T14:25:53",
+  "overall": {
+    "files": 320,
+    "audio_min": 911.75,
+    "morph_wer_pct": 8.22,
+    "cer_pct": 6.17,
+    "itn_morph_wer_pct": 7.31,
+    "itn_cer_pct": 5.3,
+    "rtf": 0.2481,
+    "elapsed_sec": 5764.0
+  },
+  "by_category": {
+    "short": {
+      "files": 80,
+      "audio_min": 11.26,
+      "morph_wer_pct": 3.84,
+      "cer_pct": 3.47,
+      "itn_morph_wer_pct": 0.92,
+      "itn_cer_pct": 0.49,
+      "rtf": 0.5118
+    },
+    "medium": {
+      "files": 80,
+      "audio_min": 30.47,
+      "morph_wer_pct": 3.32,
+      "cer_pct": 3.2,
+      "itn_morph_wer_pct": 1.49,
+      "itn_cer_pct": 0.86,
+      "rtf": 0.5172
+    },
+    "long": {
+      "files": 80,
+      "audio_min": 112.11,
+      "morph_wer_pct": 2.12,
+      "cer_pct": 1.81,
+      "itn_morph_wer_pct": 1.14,
+      "itn_cer_pct": 0.64,
+      "rtf": 0.2879
+    },
+    "super_long": {
+      "files": 80,
+      "audio_min": 757.91,
+      "morph_wer_pct": 9.3,
+      "cer_pct": 6.98,
+      "itn_morph_wer_pct": 8.46,
+      "itn_cer_pct": 6.24,
+      "rtf": 0.2274
+    }
+  }
+}

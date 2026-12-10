@@ -1,0 +1,54 @@
+{
+  "language": "CHN",
+  "tag": "after_t1_t2_phonetic_cabin",
+  "model": "Qwen/Qwen3-ASR-1.7B-hf + Phonetic-GER v2 Cabin (Qwen3-4B)",
+  "timestamp": "2026-11-27T18:49:01",
+  "overall": {
+    "files": 320,
+    "audio_min": 911.75,
+    "morph_wer_pct": 7.59,
+    "cer_pct": 5.81,
+    "itn_morph_wer_pct": 6.4,
+    "itn_cer_pct": 4.53,
+    "rtf": 0.2691,
+    "elapsed_sec": 6926.8
+  },
+  "by_category": {
+    "short": {
+      "files": 80,
+      "audio_min": 11.26,
+      "morph_wer_pct": 2.7,
+      "cer_pct": 2.29,
+      "itn_morph_wer_pct": 0.99,
+      "itn_cer_pct": 0.45,
+      "rtf": 0.5128
+    },
+    "medium": {
+      "files": 80,
+      "audio_min": 30.47,
+      "morph_wer_pct": 1.58,
+      "cer_pct": 0.96,
+      "itn_morph_wer_pct": 1.06,
+      "itn_cer_pct": 0.57,
+      "rtf": 0.5213
+    },
+    "long": {
+      "files": 80,
+      "audio_min": 112.11,
+      "morph_wer_pct": 2.63,
+      "cer_pct": 2.64,
+      "itn_morph_wer_pct": 1.12,
+      "itn_cer_pct": 0.54,
+      "rtf": 0.3835
+    },
+    "super_long": {
+      "files": 80,
+      "audio_min": 757.91,
+      "morph_wer_pct": 8.57,
+      "cer_pct": 6.53,
+      "itn_morph_wer_pct": 7.39,
+      "itn_cer_pct": 5.35,
+      "rtf": 0.2384
+    }
+  }
+}

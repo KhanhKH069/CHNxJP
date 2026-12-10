@@ -1,0 +1,45 @@
+{
+  "language": "CHN",
+  "tag": "before_base",
+  "model": "Qwen/Qwen3-ASR-1.7B-hf",
+  "lora_path": null,
+  "timestamp": "2026-11-25T23:34:49",
+  "overall": {
+    "files": 320,
+    "audio_min": 910.91,
+    "morph_wer_pct": 9.81,
+    "cer_pct": 7.36,
+    "rtf": 0.0885,
+    "elapsed_sec": 4853.3
+  },
+  "by_category": {
+    "short": {
+      "files": 80,
+      "audio_min": 11.26,
+      "morph_wer_pct": 2.9,
+      "cer_pct": 2.36,
+      "rtf": 0.2205
+    },
+    "medium": {
+      "files": 80,
+      "audio_min": 30.47,
+      "morph_wer_pct": 1.58,
+      "cer_pct": 0.97,
+      "rtf": 0.1998
+    },
+    "long": {
+      "files": 80,
+      "audio_min": 112.11,
+      "morph_wer_pct": 2.88,
+      "cer_pct": 2.83,
+      "rtf": 0.0995
+    },
+    "super_long": {
+      "files": 80,
+      "audio_min": 757.06,
+      "morph_wer_pct": 11.15,
+      "cer_pct": 8.37,
+      "rtf": 0.0805
+    }
+  }
+}

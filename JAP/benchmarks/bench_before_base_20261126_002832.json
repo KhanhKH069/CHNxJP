@@ -1,0 +1,55 @@
+{
+  "language": "JAP",
+  "tag": "before_base",
+  "model": "kotoba-tech/kotoba-whisper-v2.0",
+  "lora_path": null,
+  "timestamp": "2026-11-26T00:28:32",
+  "overall": {
+    "files": 320,
+    "audio_min": 925.77,
+    "morph_wer_pct": 13.55,
+    "cer_pct": 12.26,
+    "itn_morph_wer_pct": 13.3,
+    "itn_cer_pct": 12.01,
+    "rtf": 0.0271,
+    "elapsed_sec": 86.3
+  },
+  "by_category": {
+    "short": {
+      "files": 80,
+      "audio_min": 12.93,
+      "morph_wer_pct": 6.46,
+      "cer_pct": 5.71,
+      "itn_morph_wer_pct": 5.83,
+      "itn_cer_pct": 4.52,
+      "rtf": 0.0476
+    },
+    "medium": {
+      "files": 80,
+      "audio_min": 32.79,
+      "morph_wer_pct": 7.46,
+      "cer_pct": 6.07,
+      "itn_morph_wer_pct": 6.96,
+      "itn_cer_pct": 5.24,
+      "rtf": 0.0428
+    },
+    "long": {
+      "files": 80,
+      "audio_min": 125.74,
+      "morph_wer_pct": 9.52,
+      "cer_pct": 7.84,
+      "itn_morph_wer_pct": 9.06,
+      "itn_cer_pct": 6.98,
+      "rtf": 0.0294
+    },
+    "super_long": {
+      "files": 80,
+      "audio_min": 754.3,
+      "morph_wer_pct": 14.62,
+      "cer_pct": 13.5,
+      "itn_morph_wer_pct": 14.42,
+      "itn_cer_pct": 13.39,
+      "rtf": 0.0257
+    }
+  }
+}

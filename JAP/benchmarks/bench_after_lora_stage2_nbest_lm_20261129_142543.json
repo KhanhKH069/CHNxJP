@@ -1,0 +1,56 @@
+{
+  "language": "JAP",
+  "tag": "after_lora_stage2_nbest_lm",
+  "model": "Qwen/Qwen3-ASR-1.7B-hf (Stage-2 LoRA s=0.8 + Guard/Stitch) + N-Best(b=4) Qwen3-4B LogProb Rescore",
+  "timestamp": "2026-11-29T14:25:43",
+  "overall": {
+    "files": 320,
+    "audio_min": 925.77,
+    "morph_wer_pct": 9.19,
+    "cer_pct": 8.52,
+    "itn_morph_wer_pct": 8.9,
+    "itn_cer_pct": 8.21,
+    "rtf": 0.1734,
+    "elapsed_sec": 9631.7
+  },
+  "by_category": {
+    "short": {
+      "files": 80,
+      "audio_min": 12.93,
+      "morph_wer_pct": 3.6,
+      "cer_pct": 4.23,
+      "itn_morph_wer_pct": 3.03,
+      "itn_cer_pct": 3.03,
+      "rtf": 0.3218
+    },
+    "medium": {
+      "files": 80,
+      "audio_min": 32.79,
+      "morph_wer_pct": 3.27,
+      "cer_pct": 3.6,
+      "itn_morph_wer_pct": 2.75,
+      "itn_cer_pct": 2.66,
+      "rtf": 0.3265
+    },
+    "long": {
+      "files": 80,
+      "audio_min": 125.74,
+      "morph_wer_pct": 4.44,
+      "cer_pct": 4.47,
+      "itn_morph_wer_pct": 3.89,
+      "itn_cer_pct": 3.36,
+      "rtf": 0.2144
+    },
+    "super_long": {
+      "files": 80,
+      "audio_min": 754.3,
+      "morph_wer_pct": 10.34,
+      "cer_pct": 9.59,
+      "itn_morph_wer_pct": 10.12,
+      "itn_cer_pct": 9.46,
+      "rtf": 0.1574
+    }
+  },
+  "report_md": "c:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\benchmarks\\report_after_lora_stage2_nbest_lm_20261129_142543.md",
+  "report_json": "c:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\benchmarks\\bench_after_lora_stage2_nbest_lm_20261129_142543.json"
+}

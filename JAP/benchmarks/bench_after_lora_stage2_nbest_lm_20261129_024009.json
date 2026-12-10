@@ -1,0 +1,54 @@
+{
+  "language": "JAP",
+  "tag": "after_lora_stage2_nbest_lm",
+  "model": "Qwen/Qwen3-ASR-1.7B-hf (Stage-2 LoRA s=0.8) + N-Best(b=4) Qwen3-4B LogProb Rescore",
+  "timestamp": "2026-11-29T02:40:09",
+  "overall": {
+    "files": 320,
+    "audio_min": 925.77,
+    "morph_wer_pct": 9.24,
+    "cer_pct": 8.58,
+    "itn_morph_wer_pct": 8.95,
+    "itn_cer_pct": 8.27,
+    "rtf": 0.1732,
+    "elapsed_sec": 9666.1
+  },
+  "by_category": {
+    "short": {
+      "files": 80,
+      "audio_min": 12.93,
+      "morph_wer_pct": 3.6,
+      "cer_pct": 4.23,
+      "itn_morph_wer_pct": 3.03,
+      "itn_cer_pct": 3.03,
+      "rtf": 0.3218
+    },
+    "medium": {
+      "files": 80,
+      "audio_min": 32.79,
+      "morph_wer_pct": 3.27,
+      "cer_pct": 3.6,
+      "itn_morph_wer_pct": 2.75,
+      "itn_cer_pct": 2.66,
+      "rtf": 0.3265
+    },
+    "long": {
+      "files": 80,
+      "audio_min": 125.74,
+      "morph_wer_pct": 4.7,
+      "cer_pct": 4.73,
+      "itn_morph_wer_pct": 4.15,
+      "itn_cer_pct": 3.63,
+      "rtf": 0.213
+    },
+    "super_long": {
+      "files": 80,
+      "audio_min": 754.3,
+      "morph_wer_pct": 10.36,
+      "cer_pct": 9.61,
+      "itn_morph_wer_pct": 10.14,
+      "itn_cer_pct": 9.48,
+      "rtf": 0.1574
+    }
+  }
+}

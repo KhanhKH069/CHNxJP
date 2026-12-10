@@ -1,0 +1,55 @@
+{
+  "language": "CHN",
+  "tag": "before_base",
+  "model": "Qwen/Qwen3-ASR-1.7B-hf",
+  "lora_path": null,
+  "timestamp": "2026-11-26T00:27:02",
+  "overall": {
+    "files": 320,
+    "audio_min": 911.75,
+    "morph_wer_pct": 8.32,
+    "cer_pct": 6.31,
+    "itn_morph_wer_pct": 7.1,
+    "itn_cer_pct": 5.0,
+    "rtf": 0.0885,
+    "elapsed_sec": 74.2
+  },
+  "by_category": {
+    "short": {
+      "files": 80,
+      "audio_min": 11.26,
+      "morph_wer_pct": 2.9,
+      "cer_pct": 2.36,
+      "itn_morph_wer_pct": 1.05,
+      "itn_cer_pct": 0.45,
+      "rtf": 0.2205
+    },
+    "medium": {
+      "files": 80,
+      "audio_min": 30.47,
+      "morph_wer_pct": 1.58,
+      "cer_pct": 0.97,
+      "itn_morph_wer_pct": 1.15,
+      "itn_cer_pct": 0.65,
+      "rtf": 0.1998
+    },
+    "long": {
+      "files": 80,
+      "audio_min": 112.11,
+      "morph_wer_pct": 2.88,
+      "cer_pct": 2.83,
+      "itn_morph_wer_pct": 1.29,
+      "itn_cer_pct": 0.64,
+      "rtf": 0.0995
+    },
+    "super_long": {
+      "files": 80,
+      "audio_min": 757.91,
+      "morph_wer_pct": 9.4,
+      "cer_pct": 7.1,
+      "itn_morph_wer_pct": 8.2,
+      "itn_cer_pct": 5.89,
+      "rtf": 0.0804
+    }
+  }
+}

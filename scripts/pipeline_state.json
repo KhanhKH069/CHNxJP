@@ -1,0 +1,705 @@
+{
+  "stage": "completed_JAP_stage2_full",
+  "results": {
+    "CHN": {
+      "before_base": {
+        "language": "CHN",
+        "tag": "before_base",
+        "model": "Qwen/Qwen3-ASR-1.7B-hf",
+        "lora_path": null,
+        "timestamp": "2026-11-26T00:27:02",
+        "overall": {
+          "files": 320,
+          "audio_min": 911.75,
+          "morph_wer_pct": 8.32,
+          "cer_pct": 6.31,
+          "itn_morph_wer_pct": 7.1,
+          "itn_cer_pct": 5.0,
+          "rtf": 0.0885,
+          "elapsed_sec": 74.2
+        },
+        "by_category": {
+          "short": {
+            "files": 80,
+            "audio_min": 11.26,
+            "morph_wer_pct": 2.9,
+            "cer_pct": 2.36,
+            "itn_morph_wer_pct": 1.05,
+            "itn_cer_pct": 0.45,
+            "rtf": 0.2205
+          },
+          "medium": {
+            "files": 80,
+            "audio_min": 30.47,
+            "morph_wer_pct": 1.58,
+            "cer_pct": 0.97,
+            "itn_morph_wer_pct": 1.15,
+            "itn_cer_pct": 0.65,
+            "rtf": 0.1998
+          },
+          "long": {
+            "files": 80,
+            "audio_min": 112.11,
+            "morph_wer_pct": 2.88,
+            "cer_pct": 2.83,
+            "itn_morph_wer_pct": 1.29,
+            "itn_cer_pct": 0.64,
+            "rtf": 0.0995
+          },
+          "super_long": {
+            "files": 80,
+            "audio_min": 757.91,
+            "morph_wer_pct": 9.4,
+            "cer_pct": 7.1,
+            "itn_morph_wer_pct": 8.2,
+            "itn_cer_pct": 5.89,
+            "rtf": 0.0804
+          }
+        },
+        "report_md": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\CHN\\benchmarks\\report_before_base_20261126_002702.md",
+        "report_json": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\CHN\\benchmarks\\bench_before_base_20261126_002702.json"
+      },
+      "after_t1": {
+        "language": "CHN",
+        "tag": "after_t1",
+        "model": "Qwen/Qwen3-ASR-1.7B-hf",
+        "lora_path": null,
+        "lora_scale": 1.0,
+        "decode_cfg": {
+          "max_chunk_sec": 28.0,
+          "overlap_sec": 1.5,
+          "num_beams": 2
+        },
+        "timestamp": "2026-11-27T12:49:33",
+        "overall": {
+          "files": 320,
+          "audio_min": 911.75,
+          "morph_wer_pct": 7.92,
+          "cer_pct": 6.0,
+          "itn_morph_wer_pct": 6.72,
+          "itn_cer_pct": 4.73,
+          "rtf": 0.1431,
+          "elapsed_sec": 5718.7
+        },
+        "by_category": {
+          "short": {
+            "files": 80,
+            "audio_min": 11.26,
+            "morph_wer_pct": 2.7,
+            "cer_pct": 2.29,
+            "itn_morph_wer_pct": 0.99,
+            "itn_cer_pct": 0.45,
+            "rtf": 0.2348
+          },
+          "medium": {
+            "files": 80,
+            "audio_min": 30.47,
+            "morph_wer_pct": 1.65,
+            "cer_pct": 0.98,
+            "itn_morph_wer_pct": 1.13,
+            "itn_cer_pct": 0.59,
+            "rtf": 0.2346
+          },
+          "long": {
+            "files": 80,
+            "audio_min": 112.11,
+            "morph_wer_pct": 2.66,
+            "cer_pct": 2.65,
+            "itn_morph_wer_pct": 1.16,
+            "itn_cer_pct": 0.55,
+            "rtf": 0.0878
+          },
+          "super_long": {
+            "files": 80,
+            "audio_min": 757.91,
+            "morph_wer_pct": 8.95,
+            "cer_pct": 6.76,
+            "itn_morph_wer_pct": 7.77,
+            "itn_cer_pct": 5.58,
+            "rtf": 0.1462
+          }
+        },
+        "report_md": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\CHN\\benchmarks\\report_after_t1_20261127_124933.md",
+        "report_json": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\CHN\\benchmarks\\bench_after_t1_20261127_124933.json"
+      },
+      "after_t1_t2_ger": {
+        "language": "CHN",
+        "tag": "after_t1_t2_ger",
+        "model": "Qwen/Qwen3-ASR-1.7B-hf + GER(Qwen3-4B-Instruct-2507)",
+        "timestamp": "2026-11-27T14:25:53",
+        "overall": {
+          "files": 320,
+          "audio_min": 911.75,
+          "morph_wer_pct": 8.22,
+          "cer_pct": 6.17,
+          "itn_morph_wer_pct": 7.31,
+          "itn_cer_pct": 5.3,
+          "rtf": 0.2481,
+          "elapsed_sec": 5764.0
+        },
+        "by_category": {
+          "short": {
+            "files": 80,
+            "audio_min": 11.26,
+            "morph_wer_pct": 3.84,
+            "cer_pct": 3.47,
+            "itn_morph_wer_pct": 0.92,
+            "itn_cer_pct": 0.49,
+            "rtf": 0.5118
+          },
+          "medium": {
+            "files": 80,
+            "audio_min": 30.47,
+            "morph_wer_pct": 3.32,
+            "cer_pct": 3.2,
+            "itn_morph_wer_pct": 1.49,
+            "itn_cer_pct": 0.86,
+            "rtf": 0.5172
+          },
+          "long": {
+            "files": 80,
+            "audio_min": 112.11,
+            "morph_wer_pct": 2.12,
+            "cer_pct": 1.81,
+            "itn_morph_wer_pct": 1.14,
+            "itn_cer_pct": 0.64,
+            "rtf": 0.2879
+          },
+          "super_long": {
+            "files": 80,
+            "audio_min": 757.91,
+            "morph_wer_pct": 9.3,
+            "cer_pct": 6.98,
+            "itn_morph_wer_pct": 8.46,
+            "itn_cer_pct": 6.24,
+            "rtf": 0.2274
+          }
+        },
+        "report_md": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\CHN\\benchmarks\\report_after_t1_t2_ger_20261127_142553.md",
+        "report_json": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\CHN\\benchmarks\\bench_after_t1_t2_ger_20261127_142553.json"
+      },
+      "after_t1_t2_phonetic_strict": {
+        "language": "CHN",
+        "tag": "after_t1_t2_phonetic_strict",
+        "model": "Qwen/Qwen3-ASR-1.7B-hf + Phonetic-GER v2 Strict (Qwen3-4B)",
+        "timestamp": "2026-11-27T18:48:49",
+        "overall": {
+          "files": 320,
+          "audio_min": 911.75,
+          "morph_wer_pct": 7.7,
+          "cer_pct": 5.87,
+          "itn_morph_wer_pct": 6.51,
+          "itn_cer_pct": 4.59,
+          "rtf": 0.2691,
+          "elapsed_sec": 6926.8
+        },
+        "by_category": {
+          "short": {
+            "files": 80,
+            "audio_min": 11.26,
+            "morph_wer_pct": 2.7,
+            "cer_pct": 2.29,
+            "itn_morph_wer_pct": 0.99,
+            "itn_cer_pct": 0.45,
+            "rtf": 0.5128
+          },
+          "medium": {
+            "files": 80,
+            "audio_min": 30.47,
+            "morph_wer_pct": 1.58,
+            "cer_pct": 0.96,
+            "itn_morph_wer_pct": 1.06,
+            "itn_cer_pct": 0.57,
+            "rtf": 0.5213
+          },
+          "long": {
+            "files": 80,
+            "audio_min": 112.11,
+            "morph_wer_pct": 2.63,
+            "cer_pct": 2.64,
+            "itn_morph_wer_pct": 1.12,
+            "itn_cer_pct": 0.54,
+            "rtf": 0.3835
+          },
+          "super_long": {
+            "files": 80,
+            "audio_min": 757.91,
+            "morph_wer_pct": 8.69,
+            "cer_pct": 6.6,
+            "itn_morph_wer_pct": 7.52,
+            "itn_cer_pct": 5.42,
+            "rtf": 0.2384
+          }
+        },
+        "report_md": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\CHN\\benchmarks\\report_after_t1_t2_phonetic_strict_20261127_184849.md",
+        "report_json": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\CHN\\benchmarks\\bench_after_t1_t2_phonetic_strict_20261127_184849.json"
+      },
+      "after_t1_t2_phonetic_cabin": {
+        "language": "CHN",
+        "tag": "after_t1_t2_phonetic_cabin",
+        "model": "Qwen/Qwen3-ASR-1.7B-hf + Phonetic-GER v2 Cabin (Qwen3-4B)",
+        "timestamp": "2026-11-27T18:49:01",
+        "overall": {
+          "files": 320,
+          "audio_min": 911.75,
+          "morph_wer_pct": 7.59,
+          "cer_pct": 5.81,
+          "itn_morph_wer_pct": 6.4,
+          "itn_cer_pct": 4.53,
+          "rtf": 0.2691,
+          "elapsed_sec": 6926.8
+        },
+        "by_category": {
+          "short": {
+            "files": 80,
+            "audio_min": 11.26,
+            "morph_wer_pct": 2.7,
+            "cer_pct": 2.29,
+            "itn_morph_wer_pct": 0.99,
+            "itn_cer_pct": 0.45,
+            "rtf": 0.5128
+          },
+          "medium": {
+            "files": 80,
+            "audio_min": 30.47,
+            "morph_wer_pct": 1.58,
+            "cer_pct": 0.96,
+            "itn_morph_wer_pct": 1.06,
+            "itn_cer_pct": 0.57,
+            "rtf": 0.5213
+          },
+          "long": {
+            "files": 80,
+            "audio_min": 112.11,
+            "morph_wer_pct": 2.63,
+            "cer_pct": 2.64,
+            "itn_morph_wer_pct": 1.12,
+            "itn_cer_pct": 0.54,
+            "rtf": 0.3835
+          },
+          "super_long": {
+            "files": 80,
+            "audio_min": 757.91,
+            "morph_wer_pct": 8.57,
+            "cer_pct": 6.53,
+            "itn_morph_wer_pct": 7.39,
+            "itn_cer_pct": 5.35,
+            "rtf": 0.2384
+          }
+        },
+        "report_md": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\CHN\\benchmarks\\report_after_t1_t2_phonetic_cabin_20261127_184901.md",
+        "report_json": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\CHN\\benchmarks\\bench_after_t1_t2_phonetic_cabin_20261127_184901.json"
+      }
+    },
+    "JAP": {
+      "before_base": {
+        "language": "JAP",
+        "tag": "before_qwen3_base",
+        "model": "Qwen/Qwen3-ASR-1.7B-hf",
+        "lora_path": null,
+        "timestamp": "2026-11-26T01:57:43",
+        "overall": {
+          "files": 320,
+          "audio_min": 925.77,
+          "morph_wer_pct": 11.79,
+          "cer_pct": 10.57,
+          "itn_morph_wer_pct": 11.14,
+          "itn_cer_pct": 9.99,
+          "rtf": 0.0959,
+          "elapsed_sec": 5342.8
+        },
+        "by_category": {
+          "short": {
+            "files": 80,
+            "audio_min": 12.93,
+            "morph_wer_pct": 5.72,
+            "cer_pct": 4.97,
+            "itn_morph_wer_pct": 3.67,
+            "itn_cer_pct": 2.88,
+            "rtf": 0.2846
+          },
+          "medium": {
+            "files": 80,
+            "audio_min": 32.79,
+            "morph_wer_pct": 5.14,
+            "cer_pct": 4.33,
+            "itn_morph_wer_pct": 4.27,
+            "itn_cer_pct": 3.17,
+            "rtf": 0.2355
+          },
+          "long": {
+            "files": 80,
+            "audio_min": 125.74,
+            "morph_wer_pct": 6.18,
+            "cer_pct": 5.28,
+            "itn_morph_wer_pct": 5.2,
+            "itn_cer_pct": 3.98,
+            "rtf": 0.1205
+          },
+          "super_long": {
+            "files": 80,
+            "audio_min": 754.3,
+            "morph_wer_pct": 13.13,
+            "cer_pct": 11.95,
+            "itn_morph_wer_pct": 12.58,
+            "itn_cer_pct": 11.55,
+            "rtf": 0.0825
+          }
+        },
+        "report_md": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\benchmarks\\report_before_qwen3_base_20261126_015743.md",
+        "report_json": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\benchmarks\\bench_before_qwen3_base_20261126_015743.json"
+      },
+      "before_kotoba_archived": {
+        "language": "JAP",
+        "tag": "before_base",
+        "model": "kotoba-tech/kotoba-whisper-v2.0",
+        "lora_path": null,
+        "timestamp": "2026-11-26T00:28:32",
+        "overall": {
+          "files": 320,
+          "audio_min": 925.77,
+          "morph_wer_pct": 13.55,
+          "cer_pct": 12.26,
+          "itn_morph_wer_pct": 13.3,
+          "itn_cer_pct": 12.01,
+          "rtf": 0.0271,
+          "elapsed_sec": 86.3
+        },
+        "by_category": {
+          "short": {
+            "files": 80,
+            "audio_min": 12.93,
+            "morph_wer_pct": 6.46,
+            "cer_pct": 5.71,
+            "itn_morph_wer_pct": 5.83,
+            "itn_cer_pct": 4.52,
+            "rtf": 0.0476
+          },
+          "medium": {
+            "files": 80,
+            "audio_min": 32.79,
+            "morph_wer_pct": 7.46,
+            "cer_pct": 6.07,
+            "itn_morph_wer_pct": 6.96,
+            "itn_cer_pct": 5.24,
+            "rtf": 0.0428
+          },
+          "long": {
+            "files": 80,
+            "audio_min": 125.74,
+            "morph_wer_pct": 9.52,
+            "cer_pct": 7.84,
+            "itn_morph_wer_pct": 9.06,
+            "itn_cer_pct": 6.98,
+            "rtf": 0.0294
+          },
+          "super_long": {
+            "files": 80,
+            "audio_min": 754.3,
+            "morph_wer_pct": 14.62,
+            "cer_pct": 13.5,
+            "itn_morph_wer_pct": 14.42,
+            "itn_cer_pct": 13.39,
+            "rtf": 0.0257
+          }
+        },
+        "report_md": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\benchmarks\\report_before_base_20261126_002832.md",
+        "report_json": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\benchmarks\\bench_before_base_20261126_002832.json"
+      },
+      "after_lora": {
+        "language": "JAP",
+        "tag": "after_lora",
+        "model": "Qwen/Qwen3-ASR-1.7B-hf",
+        "lora_path": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\checkpoints\\qwen3_asr_jap_lora_20261126_103928\\best_lora",
+        "timestamp": "2026-11-26T20:56:21",
+        "overall": {
+          "files": 320,
+          "audio_min": 925.77,
+          "morph_wer_pct": 10.43,
+          "cer_pct": 9.68,
+          "itn_morph_wer_pct": 10.15,
+          "itn_cer_pct": 9.37,
+          "rtf": 0.1603,
+          "elapsed_sec": 8922.7
+        },
+        "by_category": {
+          "short": {
+            "files": 80,
+            "audio_min": 12.93,
+            "morph_wer_pct": 5.12,
+            "cer_pct": 5.43,
+            "itn_morph_wer_pct": 4.5,
+            "itn_cer_pct": 4.24,
+            "rtf": 0.4935
+          },
+          "medium": {
+            "files": 80,
+            "audio_min": 32.79,
+            "morph_wer_pct": 4.36,
+            "cer_pct": 4.62,
+            "itn_morph_wer_pct": 3.83,
+            "itn_cer_pct": 3.68,
+            "rtf": 0.4015
+          },
+          "long": {
+            "files": 80,
+            "audio_min": 125.74,
+            "morph_wer_pct": 5.88,
+            "cer_pct": 5.96,
+            "itn_morph_wer_pct": 5.33,
+            "itn_cer_pct": 4.88,
+            "rtf": 0.206
+          },
+          "super_long": {
+            "files": 80,
+            "audio_min": 754.3,
+            "morph_wer_pct": 11.56,
+            "cer_pct": 10.69,
+            "itn_morph_wer_pct": 11.34,
+            "itn_cer_pct": 10.57,
+            "rtf": 0.1365
+          }
+        },
+        "report_md": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\benchmarks\\report_after_lora_20261126_205621.md",
+        "report_json": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\benchmarks\\bench_after_lora_20261126_205621.json"
+      },
+      "after_lora_t1": {
+        "language": "JAP",
+        "tag": "after_lora_t1",
+        "model": "Qwen/Qwen3-ASR-1.7B-hf",
+        "lora_path": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\checkpoints\\qwen3_asr_jap_lora_20261126_103928\\best_lora",
+        "lora_scale": 0.7,
+        "decode_cfg": {
+          "max_chunk_sec": 28.0,
+          "overlap_sec": 1.5,
+          "num_beams": 2
+        },
+        "timestamp": "2026-11-27T00:04:42",
+        "overall": {
+          "files": 320,
+          "audio_min": 925.77,
+          "morph_wer_pct": 9.61,
+          "cer_pct": 8.84,
+          "itn_morph_wer_pct": 9.31,
+          "itn_cer_pct": 8.53,
+          "rtf": 0.0995,
+          "elapsed_sec": 5542.5
+        },
+        "by_category": {
+          "short": {
+            "files": 80,
+            "audio_min": 12.93,
+            "morph_wer_pct": 4.66,
+            "cer_pct": 4.99,
+            "itn_morph_wer_pct": 4.08,
+            "itn_cer_pct": 3.8,
+            "rtf": 0.2943
+          },
+          "medium": {
+            "files": 80,
+            "audio_min": 32.79,
+            "morph_wer_pct": 3.71,
+            "cer_pct": 3.97,
+            "itn_morph_wer_pct": 3.19,
+            "itn_cer_pct": 3.03,
+            "rtf": 0.3057
+          },
+          "long": {
+            "files": 80,
+            "audio_min": 125.74,
+            "morph_wer_pct": 4.93,
+            "cer_pct": 4.8,
+            "itn_morph_wer_pct": 4.39,
+            "itn_cer_pct": 3.71,
+            "rtf": 0.1113
+          },
+          "super_long": {
+            "files": 80,
+            "audio_min": 754.3,
+            "morph_wer_pct": 10.74,
+            "cer_pct": 9.9,
+            "itn_morph_wer_pct": 10.51,
+            "itn_cer_pct": 9.76,
+            "rtf": 0.0853
+          }
+        },
+        "report_md": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\benchmarks\\report_after_lora_t1_20261127_000442.md",
+        "report_json": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\benchmarks\\bench_after_lora_t1_20261127_000442.json"
+      },
+      "after_lora_t1_nbest_lm": {
+        "language": "JAP",
+        "tag": "after_lora_t1_nbest_lm",
+        "model": "Qwen/Qwen3-ASR-1.7B-hf (LoRA 0.70) + N-Best(b=4) Qwen3-4B LogProb Rescore",
+        "timestamp": "2026-11-27T21:14:40",
+        "overall": {
+          "files": 320,
+          "audio_min": 925.77,
+          "morph_wer_pct": 9.35,
+          "cer_pct": 8.68,
+          "itn_morph_wer_pct": 9.05,
+          "itn_cer_pct": 8.36,
+          "rtf": 0.1754,
+          "elapsed_sec": 8733.1
+        },
+        "by_category": {
+          "short": {
+            "files": 80,
+            "audio_min": 12.93,
+            "morph_wer_pct": 3.78,
+            "cer_pct": 4.36,
+            "itn_morph_wer_pct": 3.21,
+            "itn_cer_pct": 3.16,
+            "rtf": 0.3079
+          },
+          "medium": {
+            "files": 80,
+            "audio_min": 32.79,
+            "morph_wer_pct": 3.51,
+            "cer_pct": 3.88,
+            "itn_morph_wer_pct": 2.99,
+            "itn_cer_pct": 2.94,
+            "rtf": 0.3171
+          },
+          "long": {
+            "files": 80,
+            "audio_min": 125.74,
+            "morph_wer_pct": 4.52,
+            "cer_pct": 4.55,
+            "itn_morph_wer_pct": 3.97,
+            "itn_cer_pct": 3.44,
+            "rtf": 0.2044
+          },
+          "super_long": {
+            "files": 80,
+            "audio_min": 754.3,
+            "morph_wer_pct": 10.51,
+            "cer_pct": 9.76,
+            "itn_morph_wer_pct": 10.27,
+            "itn_cer_pct": 9.63,
+            "rtf": 0.1621
+          }
+        },
+        "report_md": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\benchmarks\\report_after_lora_t1_nbest_lm_20261127_211440.md",
+        "report_json": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\benchmarks\\bench_after_lora_t1_nbest_lm_20261127_211440.json"
+      },
+      "after_lora_stage2": {
+        "language": "JAP",
+        "tag": "after_lora_stage2",
+        "model": "Qwen/Qwen3-ASR-1.7B-hf (Stage-2 Context LoRA s=0.8, b=4 + Loop/EOS Guard + Phonetic Stitch)",
+        "timestamp": "2026-11-29T14:25:33",
+        "overall": {
+          "files": 320,
+          "audio_min": 925.77,
+          "morph_wer_pct": 9.27,
+          "cer_pct": 8.57,
+          "itn_morph_wer_pct": 8.97,
+          "itn_cer_pct": 8.25,
+          "rtf": 0.1644,
+          "elapsed_sec": 9129.2
+        },
+        "by_category": {
+          "short": {
+            "files": 80,
+            "audio_min": 12.93,
+            "morph_wer_pct": 4.01,
+            "cer_pct": 4.56,
+            "itn_morph_wer_pct": 3.44,
+            "itn_cer_pct": 3.36,
+            "rtf": 0.3106
+          },
+          "medium": {
+            "files": 80,
+            "audio_min": 32.79,
+            "morph_wer_pct": 3.47,
+            "cer_pct": 3.74,
+            "itn_morph_wer_pct": 2.95,
+            "itn_cer_pct": 2.8,
+            "rtf": 0.3206
+          },
+          "long": {
+            "files": 80,
+            "audio_min": 125.74,
+            "morph_wer_pct": 4.62,
+            "cer_pct": 4.55,
+            "itn_morph_wer_pct": 4.06,
+            "itn_cer_pct": 3.44,
+            "rtf": 0.2053
+          },
+          "super_long": {
+            "files": 80,
+            "audio_min": 754.3,
+            "morph_wer_pct": 10.4,
+            "cer_pct": 9.62,
+            "itn_morph_wer_pct": 10.16,
+            "itn_cer_pct": 9.48,
+            "rtf": 0.1482
+          }
+        },
+        "report_md": "c:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\benchmarks\\report_after_lora_stage2_20261129_142533.md",
+        "report_json": "c:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\benchmarks\\bench_after_lora_stage2_20261129_142533.json"
+      },
+      "after_lora_stage2_nbest_lm": {
+        "language": "JAP",
+        "tag": "after_lora_stage2_nbest_lm",
+        "model": "Qwen/Qwen3-ASR-1.7B-hf (Stage-2 LoRA s=0.8 + Guard/Stitch) + N-Best(b=4) Qwen3-4B LogProb Rescore",
+        "timestamp": "2026-11-29T14:25:43",
+        "overall": {
+          "files": 320,
+          "audio_min": 925.77,
+          "morph_wer_pct": 9.19,
+          "cer_pct": 8.52,
+          "itn_morph_wer_pct": 8.9,
+          "itn_cer_pct": 8.21,
+          "rtf": 0.1734,
+          "elapsed_sec": 9631.7
+        },
+        "by_category": {
+          "short": {
+            "files": 80,
+            "audio_min": 12.93,
+            "morph_wer_pct": 3.6,
+            "cer_pct": 4.23,
+            "itn_morph_wer_pct": 3.03,
+            "itn_cer_pct": 3.03,
+            "rtf": 0.3218
+          },
+          "medium": {
+            "files": 80,
+            "audio_min": 32.79,
+            "morph_wer_pct": 3.27,
+            "cer_pct": 3.6,
+            "itn_morph_wer_pct": 2.75,
+            "itn_cer_pct": 2.66,
+            "rtf": 0.3265
+          },
+          "long": {
+            "files": 80,
+            "audio_min": 125.74,
+            "morph_wer_pct": 4.44,
+            "cer_pct": 4.47,
+            "itn_morph_wer_pct": 3.89,
+            "itn_cer_pct": 3.36,
+            "rtf": 0.2144
+          },
+          "super_long": {
+            "files": 80,
+            "audio_min": 754.3,
+            "morph_wer_pct": 10.34,
+            "cer_pct": 9.59,
+            "itn_morph_wer_pct": 10.12,
+            "itn_cer_pct": 9.46,
+            "rtf": 0.1574
+          }
+        },
+        "report_md": "c:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\benchmarks\\report_after_lora_stage2_nbest_lm_20261129_142543.md",
+        "report_json": "c:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\benchmarks\\bench_after_lora_stage2_nbest_lm_20261129_142543.json"
+      }
+    }
+  },
+  "checkpoints": {
+    "JAP": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\checkpoints\\qwen3_asr_jap_stage2_ctx_20261128_092828\\best_lora",
+    "JAP_stage1": "C:\\Users\\Admin\\Desktop\\khanhkh069\\JAPxCHN\\JAP\\checkpoints\\qwen3_asr_jap_lora_20261126_103928\\best_lora"
+  },
+  "updated_at": "2026-11-29T14:25:43",
+  "total_elapsed_hours": 10.28
+}
